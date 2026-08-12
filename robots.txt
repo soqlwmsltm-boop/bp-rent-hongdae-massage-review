@@ -2,4 +2,5 @@ User-agent: *
 Allow: /
 
 Sitemap: https://hongdae-massage-review.xyz/sitemap.xml
+Sitemap: https://hongdae-massage-review.xyz/sitemap-pages.xml
 Sitemap: https://hongdae-massage-review.xyz/sitemap-index.xml
